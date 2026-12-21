@@ -38,7 +38,7 @@ Off the clock I build things to find out how big systems work, like a Discord-st
 - **[Netz](https://github.com/sulaimankhan8/Netz)** — [Teach every method page in full, publish the tax pages](https://github.com/sulaimankhan8/Netz/commit/3d2dde39b8fd4ceb41135edc33efe52db758db7b) <sub>Nov 21</sub>
 - **[Portfolio](https://github.com/sulaimankhan8/Portfolio)** — [Refresh sitemap dates, add dateModified structured data, expand llms.txt](https://github.com/sulaimankhan8/Portfolio/commit/eb2369b1c23bddefc61f85e0710d67fa3566458c) <sub>Nov 15</sub>
 
-<sub>Pulled from my commits by a GitHub Action · last refreshed Dec 20, 2026</sub>
+<sub>Pulled from my commits by a GitHub Action · last refreshed Dec 21, 2026</sub>
 <!-- shipping:end -->
 
 ## Featured projects
